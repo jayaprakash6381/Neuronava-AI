@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuroNova AI — The Future of Intelligent Automation</title>
+    <meta name="description"
+        content="NeuroNova AI is a premier AI agency delivering intelligent automation, machine learning solutions, and generative AI services for forward-thinking businesses." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Spline 3D viewer (jsDelivr CDN — more reliable than unpkg) -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@splinetool/viewer@latest/build/spline-viewer.js"></script>
+</head>
+
+<body>
+
+    <!-- ══════════  NAVBAR — Logo left · Hamburger right  ══════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="logo" id="logo">
+                     <circle cx="11" cy="11" r="10" stroke="#e8253c" stroke-width="1.5" />
+                        <path d="M11 4 L11 18 M4 11 L18 11 M6.5 6.5 L15.5 15.5 M15.5 6.5 L6.5 15.5" stroke="#e8253c"
+                        <span class="logo-icon">
+                    <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                       stroke-width="1" stroke-linecap="round" />
+                    </svg>
+                </span>
+                <span class="logo-text">NeuroNova <span class="logo-ai">AI</span></span>
+            </a>
+
+            <!-- Full nav links (hidden at small screens) -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Our Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Get Started button -->
+            <a href="#contact" class="cta-btn nav-cta" id="nav-cta">Get Started</a>
+
+            <!-- Hamburger (right side, always visible on mobile, visible on desktop too as a menu icon like reference) -->
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ══════════  HERO  ══════════ -->
+    <section class="hero" id="hero">
+
+        <!-- Background layers -->
+        <div class="hero-bg">
+            <div class="hero-bg-base"></div>
+            <div class="hero-bg-light"></div>
+            <div class="hero-bg-vignette"></div>
+            <div class="hero-grain"></div>
+        </div>
+
+        <!-- Spline 3D Robot — centred, mouse-interactive -->
+        <div class="hero-spline-wrap" id="hero-spline-wrap">
+            <spline-viewer id="spline-robot" url="https://prod.spline.design/kVtUXNuvbQ2LENSf/scene.splinecode">
+            </spline-viewer>
+        </div>
+
+        <!-- LEFT — hero text (sits over bottom-left like reference) -->
+        <div class="hero-content" id="hero-content">
+            <div class="hero-label">
+                <span class="label-dot"></span>
+                Artificial Intelligence Agency
+            </div>
+
+            <h1 class="hero-title">
+                <span class="hero-title-ghost">Intelligent</span>
+                <span class="hero-title-main">Future</span>
+            </h1>
+
+            <div class="hero-bottom-row">
+                <!-- Thumbnail strip — bottom LEFT (under the title, like reference) -->
+                <div class="hero-thumb-strip" id="thumb-strip">
+                    <div class="thumb active" id="thumb-1">
+                        <div class="thumb-inner thumb-bg-1">
+                            <span class="thumb-label">AI</span>
+                        </div>
+                    </div>
+                    <div class="thumb" id="thumb-2">
+                        <div class="thumb-inner thumb-bg-2">
+                            <span class="thumb-label">ML</span>
+                        </div>
+                    </div>
+                    <div class="thumb" id="thumb-3">
+                        <div class="thumb-inner thumb-bg-3">
+                            <span class="thumb-label">NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-tagline">
+                    <p>We build AI systems that think, learn, and<br />transform the way your business operates.</p>
+                    <div class="hero-actions">
+                        <a href="#services" class="cta-btn" id="hero-cta">Explore Services</a>
+                        <a href="#work" class="ghost-btn" id="hero-ghost">Our Work ↗</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT — side info card (like "Our visuals" in reference) -->
+        <div class="hero-side-card" id="side-card">
+            <h3>Our Capabilities</h3>
+            <p>From large language models to autonomous agents — we engineer AI that delivers measurable impact for your
+                business.</p>
+            <a href="#services" class="side-card-link">Discover More ↗</a>
+        </div>
+
+        <!-- NeuroNova brand badge — covers the Spline watermark at bottom-right -->
+        <div class="hero-brand-badge" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 22 22" fill="none">
+                <circle cx="11" cy="11" r="10" stroke="#e8253c" stroke-width="1.5" />
+                <path d="M11 4 L11 18 M4 11 L18 11 M6.5 6.5 L15.5 15.5 M15.5 6.5 L6.5 15.5" stroke="#e8253c"
+                    stroke-width="1" stroke-linecap="round" />
+            </svg>
+            <span>NeuroNova <em>AI</em></span>
+        </div>
+
+    </section>
+
+    <!-- ══════════  SERVICES  ══════════ -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">AI Services Built<br /><em>for Real Impact</em></h2>
+                <p class="section-desc">We combine cutting-edge research with production-grade engineering to deliver AI
+                    solutions that move the needle.</p>
+            </div>
+            <div class="services-grid" id="services-grid">
+
+                <div class="service-card" id="svc-1">
+                    <div class="svc-icon">🧠</div>
+                    <h3>Generative AI Solutions</h3>
+                    <p>Custom LLM fine-tuning, prompt engineering, and RAG pipelines tailored to your domain — from
+                        content generation to intelligent document analysis.</p>
+                    <span class="svc-tag">GPT-4 · Claude · Gemini</span>
+                </div>
+
+                <div class="service-card featured" id="svc-2">
+                    <div class="svc-icon">🤖</div>
+                    <h3>Autonomous AI Agents</h3>
+                    <p>Multi-agent systems that reason, plan, and execute complex workflows autonomously — reducing
+                        operational overhead by up to 80%.</p>
+                    <span class="svc-tag">LangChain · AutoGen · CrewAI</span>
+                </div>
+
+                <div class="service-card" id="svc-3">
+                    <div class="svc-icon">📊</div>
+                    <h3>Predictive Analytics & ML</h3>
+                    <p>End-to-end machine learning pipelines — from data engineering and model training to deployment,
+                        monitoring, and continuous retraining.</p>
+                    <span class="svc-tag">PyTorch · TensorFlow · MLflow</span>
+                </div>
+
+                <div class="service-card" id="svc-4">
+                    <div class="svc-icon">💬</div>
+                    <h3>Conversational AI & Chatbots</h3>
+                    <p>Intelligent virtual assistants and support automation that understand context, handle nuance, and
+                        integrate seamlessly with your existing stack.</p>
+                    <span class="svc-tag">NLP · Voice AI · Omnichannel</span>
+                </div>
+
+                <div class="service-card" id="svc-5">
+                    <div class="svc-icon">👁️</div>
+                    <h3>Computer Vision Systems</h3>
+                    <p>Real-time object detection, visual inspection, facial recognition, and document processing
+                        powered by state-of-the-art vision models.</p>
+                    <span class="svc-tag">YOLO · SAM · OpenCV</span>
+                </div>
+
+                <div class="service-card" id="svc-6">
+                    <div class="svc-icon">⚡</div>
+                    <h3>AI Strategy & Consulting</h3>
+                    <p>Roadmapping, AI readiness assessments, and hands-on implementation guidance to help your
+                        organization adopt AI with confidence and clarity.</p>
+                    <span class="svc-tag">Enterprise · Startups · Scaling</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════  ABOUT / STATS  ══════════ -->
+    <section class="section about" id="about">
+        <div class="container about-flex">
+            <div class="about-left">
+                <span class="section-tag">About NeuroNova AI</span>
+                <h2 class="section-title">We Don't Just Build AI.<br /><em>We Build Advantage.</em></h2>
+                <p class="about-body">NeuroNova AI is a full-service artificial intelligence agency founded by
+                    researchers and engineers who left top AI labs to help businesses harness the transformative power
+                    of modern AI — without the complexity.</p>
+                <p class="about-body">We operate at the intersection of scientific rigor and practical engineering,
+                    delivering systems that are not just impressive in demos, but robust in production.</p>
+                <a href="#contact" class="cta-btn" id="about-cta">Work With Us</a>
+            </div>
+            <div class="about-right">
+                <div class="stats-grid">
+                    <div class="stat-card" id="stat-1">
+                        <span class="stat-num">150+</span>
+                        <span class="stat-label">AI Projects Delivered</span>
+                    </div>
+                    <div class="stat-card" id="stat-2">
+                        <span class="stat-num">98%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                    <div class="stat-card" id="stat-3">
+                        <span class="stat-num">40+</span>
+                        <span class="stat-label">Enterprise Clients</span>
+                    </div>
+                    <div class="stat-card" id="stat-4">
+                        <span class="stat-num">5×</span>
+                        <span class="stat-label">Avg. ROI Delivered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════  WORK / PORTFOLIO  ══════════ -->
+    <section class="section work" id="work">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Case Studies</span>
+                <h2 class="section-title">AI That Delivered<br /><em>Real Results</em></h2>
+            </div>
+            <div class="work-grid" id="work-grid">
+                <div class="work-card" id="work-1">
+                    <div class="work-card-bg work-bg-1"></div>
+                    <div class="work-card-content">
+                        <span class="work-tag">Generative AI</span>
+                        <h3>IntelliDocs Platform</h3>
+                        <p>Built a RAG-powered document intelligence platform that reduced research time by 70% for a
+                            Fortune 500 legal firm.</p>
+                    </div>
+                </div>
+                <div class="work-card" id="work-2">
+                    <div class="work-card-bg work-bg-2"></div>
+                    <div class="work-card-content">
+                        <span class="work-tag">AI Agents</span>
+                        <h3>SupplyChain AutoPilot</h3>
+                        <p>Designed autonomous procurement agents that saved $2.4M annually for a global logistics
+                            company.</p>
+                    </div>
+                </div>
+                <div class="work-card" id="work-3">
+                    <div class="work-card-bg work-bg-3"></div>
+                    <div class="work-card-content">
+                        <span class="work-tag">Computer Vision</span>
+                        <h3>RetailSense Vision</h3>
+                        <p>Real-time shelf analytics and shrinkage detection deployed across 200+ retail stores.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════  TRUSTED BY  ══════════
+    ============================================================
+    EDITABLE SECTION — To modify brand logos:
+    - Add a new .brand-item block (copy any existing one)
+    - Change .brand-logo content to your icon or <img src="..."> tag
+    - Change .brand-name text to the company name
+    - The scroll animation updates automatically
+    ============================================================ -->
+    <section class="section trusted" id="trusted">
+        <div class="container">
+            <p class="trusted-label">
+                <span class="trusted-line"></span>
+                Trusted by forward-thinking companies
+                <span class="trusted-line"></span>
+            </p>
+        </div>
+
+        <div class="brands-track-wrap">
+            <div class="brands-track" id="brands-track">
+
+                <!-- ════ BRAND LOGOS — Edit freely below ════ -->
+
+                <div class="brand-item">
+                    <div class="brand-logo">◈</div>
+                    <div class="brand-name">Axiom Corp</div>
+                </div>
+
+                <div class="brand-item">
+                    <div class="brand-logo">⬡</div>
+                    <div class="brand-name">HexaLabs</div>
+                </div>
+
+                <div class="brand-item">
+                    <div class="brand-logo">◇</div>
+                    <div class="brand-name">Prismatic</div>
+                </div>
+
+                <div class="brand-item">
+                    <div class="brand-logo">⊕</div>
+                    <div class="brand-name">Synapse Co</div>
+                </div>
+
+                <div class="brand-item">
+                    <div class="brand-logo">△</div>
+                    <div class="brand-name">Vertex AI</div>
+                </div>
+
+                <div class="brand-item">
+                    <div class="brand-logo">◉</div>
+                    <div class="brand-name">CoreMind</div>
+                </div>
+
+                <div class="brand-item">
+                    <div class="brand-logo">⟁</div>
+                    <div class="brand-name">TrigonTech</div>
+                </div>
+
+                <div class="brand-item">
+                    <div class="brand-logo">⬟</div>
+                    <div class="brand-name">Luminary</div>
+                </div>
+
+                <!-- ════ Duplicate set — required for seamless scroll loop ════ -->
+                <div class="brand-item" aria-hidden="true">
+                    <div class="brand-logo">◈</div>
+                    <div class="brand-name">Axiom Corp</div>
+                </div>
+                <div class="brand-item" aria-hidden="true">
+                    <div class="brand-logo">⬡</div>
+                    <div class="brand-name">HexaLabs</div>
+                </div>
+                <div class="brand-item" aria-hidden="true">
+                    <div class="brand-logo">◇</div>
+                    <div class="brand-name">Prismatic</div>
+                </div>
+                <div class="brand-item" aria-hidden="true">
+                    <div class="brand-logo">⊕</div>
+                    <div class="brand-name">Synapse Co</div>
+                </div>
+                <div class="brand-item" aria-hidden="true">
+                    <div class="brand-logo">△</div>
+                    <div class="brand-name">Vertex AI</div>
+                </div>
+                <div class="brand-item" aria-hidden="true">
+                    <div class="brand-logo">◉</div>
+                    <div class="brand-name">CoreMind</div>
+                </div>
+                <div class="brand-item" aria-hidden="true">
+                    <div class="brand-logo">⟁</div>
+                    <div class="brand-name">TrigonTech</div>
+                </div>
+                <div class="brand-item" aria-hidden="true">
+                    <div class="brand-logo">⬟</div>
+                    <div class="brand-name">Luminary</div>
+                </div>
+                <!-- ════ End brand logos ════ -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════  CONTACT  ══════════ -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-card" id="contact-card">
+                <div class="contact-bg-orb"></div>
+                <span class="section-tag">Let's Build Together</span>
+                <h2 class="section-title">Ready to Transform<br /><em>with AI?</em></h2>
+                <p class="contact-desc">Tell us about your challenge. Our team will respond within 24 hours with a
+                    tailored AI strategy proposal — no commitment required.</p>
+                <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <input type="text" id="cf-name" placeholder="Your Name" required />
+                        <input type="email" id="cf-email" placeholder="Work Email" required />
+                    </div>
+                    <input type="text" id="cf-company" placeholder="Company / Organization" />
+                    <textarea id="cf-msg" rows="4" placeholder="Describe your AI challenge or goal…"
+                        required></textarea>
+                    <button type="submit" class="cta-btn" id="cf-submit">Send Message →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════  FOOTER  ══════════ -->
+    <footer class="footer" id="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon">
+                        <svg width="20" height="20" viewBox="0 0 22 22" fill="none">
+                            <circle cx="11" cy="11" r="10" stroke="#e8253c" stroke-width="1.5" />
+                            <path d="M11 4 L11 18 M4 11 L18 11 M6.5 6.5 L15.5 15.5 M15.5 6.5 L6.5 15.5" stroke="#e8253c"
+                                stroke-width="1" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                    <span class="logo-text">NeuroNova <span class="logo-ai">AI</span></span>
+                </a>
+                <p>Building the intelligent infrastructure of tomorrow — today.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Generative AI</a></li>
+                        <li><a href="#services">AI Agents</a></li>
+                        <li><a href="#services">ML & Analytics</a></li>
+                        <li><a href="#services">Computer Vision</a></li>
+                        <li><a href="#services">AI Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#work">Case Studies</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Twitter / X</a></li>
+                        <li><a href="#">GitHub</a></li>
+                        <li><a href="mailto:hello@neuronova.ai">hello@neuronova.ai</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 NeuroNova AI. All rights reserved.</p>
+            <p>Privacy Policy · Terms of Service</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
